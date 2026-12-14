@@ -1,5 +1,5 @@
 {
-    "AE_ESEFB": false,
+    "AE_ESEFB": true,
     "AE_ESEFB_MAIL": "esef-contact@uhp.ac.ma",
     "AE_ESEFB_BtnRestDB" : true,
     "adressIP": ["160.172.57.45", "127.0.0.1"]
